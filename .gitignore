@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Production build output
+client/dist/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# System & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local cache
+.vite/
+client/.vite/
+
+# Environment variables (keep *.env.example tracked)
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Runtime user & admin uploads (keep banners & .gitkeep tracked)
+server/uploads/payments/*
+!server/uploads/payments/.gitkeep
+server/uploads/products/*
+!server/uploads/products/.gitkeep
+server/uploads/misc/*
+!server/uploads/misc/.gitkeep
